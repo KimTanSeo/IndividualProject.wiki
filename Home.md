@@ -13,7 +13,7 @@ This Wiki introduces the main concepts, tasks, references, and best practices ne
 
 
 ### **Task Topics**
-- [Task: Creating Test Cases in Polarion 2310](Task-Creating-Test-Cases-Polarion)
+- [Task: Creating Test Cases in Polarion 2310](https://github.com/KimTanSeo/IndividualProject/wiki/Creating-Test-Cases-in-Polarion-2310)
 - [Task: Organizing Test Cases with Test Runs](Task-Organizing-Test-Runs)
 - [Task: Linking Requirements to Test Cases](Task-Linking-Requirements-Tests)
 - [Task: Executing Test Runs and Logging Results](Task-Executing-Test-Runs)
