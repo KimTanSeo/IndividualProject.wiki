@@ -9,7 +9,8 @@ This Wiki introduces the main concepts, tasks, references, and best practices ne
 ## ICON  Overview
 
 ### **Concept Topic**
-- [Concept: Test Management in Polarion ALM](Concept-Test-Management-in-Polarion-ALM)
+- [Concept: Test Management in Polarion ALM](https://github.com/KimTanSeo/IndividualProject/wiki/Test-Management-in-Polarion-ALM)
+
 
 ### **Task Topics**
 - [Task: Creating Test Cases in Polarion 2310](Task-Creating-Test-Cases-Polarion)
