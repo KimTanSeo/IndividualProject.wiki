@@ -14,21 +14,21 @@ This Wiki introduces the main concepts, tasks, references, and best practices ne
 
 ### **Task Topics**
 - [Task: Creating Test Cases in Polarion 2310](https://github.com/KimTanSeo/IndividualProject/wiki/Creating-Test-Cases-in-Polarion-2310)
-- [Task: Organizing Test Cases with Test Runs](Task-Organizing-Test-Runs)
-- [Task: Linking Requirements to Test Cases](Task-Linking-Requirements-Tests)
-- [Task: Executing Test Runs and Logging Results](Task-Executing-Test-Runs)
-- [Task: Generating Test Reports & Metrics](Task-Generating-Test-Reports)
+- [Task: Organizing Test Cases with Test Runs](https://github.com/KimTanSeo/IndividualProject/wiki/Organizing-Test-Cases-with-Test-Runs)
+- [Task: Linking Requirements to Test Cases](https://github.com/KimTanSeo/IndividualProject/wiki/Task:-Linking-Requirements-to-Test-Cases)
+- [Task: Executing Test Runs and Logging Results](https://github.com/KimTanSeo/IndividualProject/wiki/Executing-Test-Runs-and-Logging-Results)
+- [Task: Generating Test Reports & Metrics](https://github.com/KimTanSeo/IndividualProject/wiki/Generating-Test-Reports-&-Metrics)
 
 ### **Reference Topics**
-- [Reference: Polarion Test Work Item Types](Reference-Test-Work-Items)
-- [Reference: Link Roles for Testing](Reference-Link-Roles)
+- [Reference: Polarion Test Work Item Types](https://github.com/KimTanSeo/IndividualProject/wiki/Polarion-Test-Work-Item-Types)
+- [Reference: Link Roles for Testing](https://github.com/KimTanSeo/IndividualProject/wiki/Link-Roles-for-Testing)
 
 ### **Guides**
-- [Guide: Best Practices for Test Case Design](Guide-Test-Case-Design)
-- [Guide: Setting Up a Test Project Template in Polarion](Guide-Test-Project-Template)
+- [Guide: Best Practices for Test Case Design](https://github.com/KimTanSeo/IndividualProject/wiki/Guide-Test-Case-Design)
+- [Guide: Setting Up a Test Project Template in Polarion](https://github.com/KimTanSeo/IndividualProject/wiki/Guide-Test-Project-Template)
 
 ### **FAQ**
-- [FAQ: Common Testing Issues & Solutions](FAQ-Testing-Issues)
+- [FAQ: Common Testing Issues & Solutions](https://github.com/KimTanSeo/IndividualProject/wiki/FAQ-Testing-Issues)
 
 ---
 
