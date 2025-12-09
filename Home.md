@@ -19,7 +19,7 @@ This Wiki introduces the main concepts, tasks, references, and best practices ne
 - [Task: Generating Test Reports & Metrics](Task-Generating-Test-Reports)
 
 ### **Reference Topics**
-- [B - Reference: Polarion Test Work Item Types](B - Reference-Test-Work-Items)
+- [Reference: Polarion Test Work Item Types](Reference-Test-Work-Items)
 - [Reference: Link Roles for Testing](Reference-Link-Roles)
 
 ### **Guides**
