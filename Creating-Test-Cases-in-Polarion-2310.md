@@ -8,15 +8,17 @@ Create a Test Case Work Item that defines steps, inputs, and expected results.
 ## Steps
 
 1. Navigate to your project → **Work Items**
-2. Click **New Work Item → Test Case**
-3. Enter a descriptive **Title**
-4. Fill the following fields:
+2. Click **+** 
+3. Select  **Test Case**
+→ Result: The properties of the Work Item 'Test Case' show in the sidebar the right of your screen
+4. Enter a descriptive **Title**
+5. Fill the following fields:
    - **Description**
-   - **Preconditions**
-   - **Test Steps** (table or rich text)
-   - **Expected Results**
+   - **Preconditions** (! not visible on Screenshot)
+   - **Test Steps**  (! not visible on Screenshot)
+   - **Expected Results**  (! not visible on Screenshot)
 
-![Screenshot](images/create-test-case.png)
+![Screenshot](![alt](url))
 
 5. Assign metadata:
    - **Priority**
