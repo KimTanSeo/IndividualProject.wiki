@@ -14,11 +14,12 @@ Create a Test Case Work Item that defines steps, inputs, and expected results.
 4. Enter a descriptive **Title**
 5. Fill the following fields:
    - **Description**
-   - **Preconditions** (! not visible on Screenshot)
-   - **Test Steps**  (! not visible on Screenshot)
-   - **Expected Results**  (! not visible on Screenshot)
+   - **Preconditions** (! not visible on Screenshot 1)
+   - **Test Steps**  (! not visible on Screenshot 1)
+   - **Expected Results**  (! not visible on Screenshot 1)
 
-![Screenshot](![alt](url))
+[Screenshot 1](<img width="80%" align="left" alt="2025-12-11_001-" src="https://github.com/user-attachments/assets/97d85da3-6d0e-4103-a140-f4f86c25d778" />
+[alt](url)) <br>
 
 5. Assign metadata:
    - **Priority**
