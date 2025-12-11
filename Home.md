@@ -6,7 +6,7 @@ This Wiki introduces the main concepts, tasks, references, and best practices ne
 
 ---
 
-## ICON  Overview
+ Overview
 
 ### **Concept Topic**
 - [Concept: Test Management in Polarion ALM](https://github.com/KimTanSeo/IndividualProject/wiki/Test-Management-in-Polarion-ALM)
