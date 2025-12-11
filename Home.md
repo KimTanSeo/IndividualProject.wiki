@@ -32,7 +32,7 @@ This Wiki introduces the main concepts, tasks, references, and best practices ne
 
 ---
 
-## ICON Target Audience
+🧑🏽‍🧑🏻 Target Audience <br>
 This documentation is written for:
 - Test engineers  
 - Developers  
@@ -41,8 +41,6 @@ This documentation is written for:
 
 ---
 
-## ICON Images
-Images are included as placeholders like:
 
 
 
